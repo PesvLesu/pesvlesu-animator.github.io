@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио аниматора | Твоё Имя</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+    header { text-align: center; padding: 30px 0; border-bottom: 2px solid #eee; }
+    h1 { margin: 0; color: #2c3e50; }
+    .subtitle { color: #7f8c8d; margin: 5px 0 20px; }
+    .section { margin: 30px 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 10px; text-align: center; }
+    .card img { max-width: 100%; border-radius: 4px; }
+    .card-title { font-weight: 600; margin: 8px 0 4px; font-size: 14px; }
+    .card-meta { font-size: 12px; color: #666; }
+    video, img { max-width: 100%; height: auto; }
+    .contact { background: #f8f9fa; padding: 15px; border-radius: 8px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎬 Твоё Имя</h1>
+    <p class="subtitle">Аниматор игр • Spine • Pixel Art • Flash</p>
+  </header>
+
+  <section class="section">
+    <h2>🎥 Демо-рил</h2>
+    <!-- Замени ссылку на своё видео с YouTube -->
+    <video controls poster="https://via.placeholder.com/800x450?text=Demo+Reel">
+      <source src="https://www.youtube.com/embed/ТВОЙ_ID_ВИДЕО" type="video/mp4">
+      Ваш браузер не поддерживает видео.
+    </video>
+  </section>
+
+  <section class="section">
+    <h2>🎮 Игровые анимации</h2>
+    <div class="grid">
+      <!-- Карточка 1 -->
+      <div class="card">
+        <img src="https://via.placeholder.com/200x150?text=Run+Cycle" alt="Бег">
+        <div class="card-title">Knight_Run</div>
+        <div class="card-meta">Spine 2D • Цикл бега</div>
+      </div>
+      <!-- Карточка 2 -->
+      <div class="card">
+        <img src="https://via.placeholder.com/200x150?text=Attack" alt="Атака">
+        <div class="card-title">Boss_Attack</div>
+        <div class="card-meta">Flash • Атака с подпрыгиванием</div>
+      </div>
+      <!-- Добавляй больше карточек по аналогии -->
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>⚙️ Технические навыки</h2>
+    <p>Spine 2D • Adobe Animate (Flash) • Aseprite • Unity/Godot (экспорт) • Оптимизация спрайтов</p>
+  </section>
+
+  <div class="contact">
+    <h3>📬 Связаться со мной</h3>
+    <p>Telegram: @твой_ник • Email: твой@email.com • Готов к тестовому заданию ✅</p>
+  </div>
+</body>
+</html>
